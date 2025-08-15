@@ -68,7 +68,7 @@ const UpdateBlog = () => {
           type="text"
           placeholder="Enter author name"
           value={author}
-          onChange={(event) => setAuthor(event.target.value)}
+          
           required
         />
 

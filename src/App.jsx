@@ -7,11 +7,14 @@ import AddBlogs from "./pages/AddBlogs";
 import UpdateBlog from "./pages/UpdateBlog";
 import Signup from "./pages/Signup";
 import Login from "./pages/Login";
+import Navbar from "./components/Navbar";
 
 export default function App() {
   return (
     <BrowserRouter>
+    <Navbar />
       <Routes>
+        
         <Route path = "/signup" element={<Signup />}/>
         <Route path = "/login" element = {<Login />}/>
         <Route path="/" element={<Home />} />
