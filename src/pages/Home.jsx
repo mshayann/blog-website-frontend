@@ -32,7 +32,7 @@ const Home = () => {
   return (
     <div>
       <div style={{ maxWidth: "700px", margin: "auto", padding: "20px" }}>
-        <h1>My Blogs</h1>
+        <h1>All Blogs</h1>
         <Link
           to="/addBlog"
           style={{
@@ -48,6 +48,8 @@ const Home = () => {
           + Add New Blog
         </Link>
         {blogs.map(({ _id, title, content, author }) => (
+          <Link to={`/viewBlog/${_id}`} 
+           style={{ textDecoration: "none", color: "inherit" }}>
           <div
             key={_id}
             style={{
@@ -64,27 +66,11 @@ const Home = () => {
             </p>
             <p style={{ fontStyle: "italic", color: "#888" }}>By {author}</p>
             <div>
-              <Link
-                to={`/updateBlog/${_id}`}
-                style={{ marginRight: "15px", color: "#007bff" }}
-              >
-                Edit
-              </Link>
-              <button
-                onClick={() => deleteBlog(_id)}
-                style={{
-                  background: "#dc3545",
-                  color: "white",
-                  border: "none",
-                  padding: "5px 10px",
-                  borderRadius: "4px",
-                  cursor: "pointer",
-                }}
-              >
-                Delete
-              </button>
+              
+           
             </div>
           </div>
+          </Link>
         ))}
       </div>
     </div>

@@ -9,13 +9,14 @@ const UpdateBlog = () => {
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
   const [author, setAuthor] = useState("");
+  const userId = localStorage.getItem("id");
 
   async function getBlogDetails() {
     const response = await axios.get(`http://localhost:5000/getBlog/${blogId}`);
 
     setTitle(response.data.title);
     setContent(response.data.content);
-    setAuthor(response.data.author);
+    
   }
 // eslint-disable-next-line
   useEffect(() => {
@@ -28,15 +29,14 @@ const UpdateBlog = () => {
         `http://localhost:5000/updateBlog/${blogId}`,
         {
           title,
-          content,
-          author,
+          content
         }
       );
       console.log(response.data);
     } catch (error) {
       console.error("couldnt update the blog");
     }
-    navigate("/");
+    navigate("/myBlogs");
   }
   const handleSubmit = (event) => {
     event.preventDefault();
@@ -63,16 +63,8 @@ const UpdateBlog = () => {
           required
         ></textarea>
 
-        <label>Author</label>
-        <input
-          type="text"
-          placeholder="Enter author name"
-          value={author}
-          
-          required
-        />
 
-        <button type="submit">Add Blog</button>
+        <button type="submit">Save Changes</button>
       </form>
     </div>
   );

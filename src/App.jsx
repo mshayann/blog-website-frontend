@@ -8,6 +8,9 @@ import UpdateBlog from "./pages/UpdateBlog";
 import Signup from "./pages/Signup";
 import Login from "./pages/Login";
 import Navbar from "./components/Navbar";
+import ViewBlog from "./pages/ViewBlog.jsx";
+import MyProfile from "./pages/MyProfile.jsx";
+import MyBlogs from "./pages/MyBlogs.jsx";
 
 export default function App() {
   return (
@@ -19,7 +22,12 @@ export default function App() {
         <Route path = "/login" element = {<Login />}/>
         <Route path="/" element={<Home />} />
         <Route path="/addBlog" element={<AddBlogs />} />
+        <Route path="/myProfile/:id" element={<MyProfile />} />
         <Route path="/updateBlog/:id" element={<UpdateBlog />} />
+        <Route path="/viewBlog/:id" element={<ViewBlog />} />
+        <Route path="/myBlogs" element={<MyBlogs />} />
+
+
       </Routes>
     </BrowserRouter>
   );

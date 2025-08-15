@@ -16,6 +16,9 @@ const Login = () => {
         password,
       });
       console.log(response.data);
+       // Save token & user ID to localStorage
+      localStorage.setItem("token", response.data.token);
+      localStorage.setItem("id", response.data.user.id);
       navigate("/");
     } catch (error) {
       console.error("Something went wrong");
