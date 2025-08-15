@@ -1,0 +1,61 @@
+.add-blogs-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.add-blogs-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.blog-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-form label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.blog-form input,
+.blog-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.blog-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.blog-form input:focus,
+.blog-form textarea:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 5px rgba(76, 175, 239, 0.4);
+}
+
+.blog-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #4cafef;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.blog-form button:hover {
+  background: #3a9fd6;
+}
